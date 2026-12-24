@@ -1,0 +1,5 @@
+Pumpkin textures (carved_pumpkin.png, pumpkin_side.png, pumpkin_top.png)
+Author:  alerikaisattera
+Source:  https://codeberg.org/tenplus1/farming
+License: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Changes: face and stem layers were combined with the base textures.

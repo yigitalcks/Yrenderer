@@ -93,19 +93,19 @@ Vertex vertices[] = {
     {glm::vec3{-0.5f,  0.5f,  0.5f},  glm::vec2{0.0f, 1.0f}, PT::FACE, glm::vec3{0.0f, 0.0f, 1.0f}},
     {glm::vec3{-0.5f, -0.5f,  0.5f},  glm::vec2{0.0f, 0.0f}, PT::FACE, glm::vec3{0.0f, 0.0f, 1.0f}},
 
-    {glm::vec3{-0.5f,  0.5f,  0.5f},  glm::vec2{1.0f, 0.0f}, PT::SIDE, glm::vec3{-1.0f, 0.0f, 0.0f}},
-    {glm::vec3{-0.5f,  0.5f, -0.5f},  glm::vec2{1.0f, 1.0f}, PT::SIDE, glm::vec3{-1.0f, 0.0f, 0.0f}},
-    {glm::vec3{-0.5f, -0.5f, -0.5f},  glm::vec2{0.0f, 1.0f}, PT::SIDE, glm::vec3{-1.0f, 0.0f, 0.0f}},
-    {glm::vec3{-0.5f, -0.5f, -0.5f},  glm::vec2{0.0f, 1.0f}, PT::SIDE, glm::vec3{-1.0f, 0.0f, 0.0f}},
-    {glm::vec3{-0.5f, -0.5f,  0.5f},  glm::vec2{0.0f, 0.0f}, PT::SIDE, glm::vec3{-1.0f, 0.0f, 0.0f}},
-    {glm::vec3{-0.5f,  0.5f,  0.5f},  glm::vec2{1.0f, 0.0f}, PT::SIDE, glm::vec3{-1.0f, 0.0f, 0.0f}},
+    {glm::vec3{-0.5f,  0.5f,  0.5f},  glm::vec2{1.0f, 1.0f}, PT::SIDE, glm::vec3{-1.0f, 0.0f, 0.0f}},
+    {glm::vec3{-0.5f,  0.5f, -0.5f},  glm::vec2{0.0f, 1.0f}, PT::SIDE, glm::vec3{-1.0f, 0.0f, 0.0f}},
+    {glm::vec3{-0.5f, -0.5f, -0.5f},  glm::vec2{0.0f, 0.0f}, PT::SIDE, glm::vec3{-1.0f, 0.0f, 0.0f}},
+    {glm::vec3{-0.5f, -0.5f, -0.5f},  glm::vec2{0.0f, 0.0f}, PT::SIDE, glm::vec3{-1.0f, 0.0f, 0.0f}},
+    {glm::vec3{-0.5f, -0.5f,  0.5f},  glm::vec2{1.0f, 0.0f}, PT::SIDE, glm::vec3{-1.0f, 0.0f, 0.0f}},
+    {glm::vec3{-0.5f,  0.5f,  0.5f},  glm::vec2{1.0f, 1.0f}, PT::SIDE, glm::vec3{-1.0f, 0.0f, 0.0f}},
 
-    {glm::vec3{0.5f,  0.5f,  0.5f},   glm::vec2{1.0f, 0.0f}, PT::SIDE, glm::vec3{1.0f, 0.0f, 0.0f}},
+    {glm::vec3{0.5f,  0.5f,  0.5f},   glm::vec2{0.0f, 1.0f}, PT::SIDE, glm::vec3{1.0f, 0.0f, 0.0f}},
     {glm::vec3{ 0.5f,  0.5f, -0.5f},  glm::vec2{1.0f, 1.0f}, PT::SIDE, glm::vec3{1.0f, 0.0f, 0.0f}},
-    {glm::vec3{ 0.5f, -0.5f, -0.5f},  glm::vec2{0.0f, 1.0f}, PT::SIDE, glm::vec3{1.0f, 0.0f, 0.0f}},
-    {glm::vec3{ 0.5f, -0.5f, -0.5f},  glm::vec2{0.0f, 1.0f}, PT::SIDE, glm::vec3{1.0f, 0.0f, 0.0f}},
+    {glm::vec3{ 0.5f, -0.5f, -0.5f},  glm::vec2{1.0f, 0.0f}, PT::SIDE, glm::vec3{1.0f, 0.0f, 0.0f}},
+    {glm::vec3{ 0.5f, -0.5f, -0.5f},  glm::vec2{1.0f, 0.0f}, PT::SIDE, glm::vec3{1.0f, 0.0f, 0.0f}},
     {glm::vec3{ 0.5f, -0.5f,  0.5f},  glm::vec2{0.0f, 0.0f}, PT::SIDE, glm::vec3{1.0f, 0.0f, 0.0f}},
-    {glm::vec3{ 0.5f,  0.5f,  0.5f},  glm::vec2{1.0f, 0.0f}, PT::SIDE, glm::vec3{1.0f, 0.0f, 0.0f}},
+    {glm::vec3{ 0.5f,  0.5f,  0.5f},  glm::vec2{0.0f, 1.0f}, PT::SIDE, glm::vec3{1.0f, 0.0f, 0.0f}},
 
     {glm::vec3{-0.5f, -0.5f, -0.5f},  glm::vec2{1.0f, 1.0f}, PT::TOP_BOTTOM, glm::vec3{0.0f, -1.0f, 0.0f}},
     {glm::vec3{ 0.5f, -0.5f, -0.5f},  glm::vec2{1.0f, 0.0f}, PT::TOP_BOTTOM, glm::vec3{0.0f, -1.0f, 0.0f}},
@@ -138,7 +138,7 @@ const glm::vec3 cubePositions[] = {
 GLuint loadTextureArray()
 {
     const std::array<const char*, 3> textureNames{
-        "carved_pumpkin.png", "pumpkin_side.png", "pumpkin_top.png"
+        "assets/carved_pumpkin.png", "assets/pumpkin_side.png", "assets/pumpkin_top.png"
     };
 
     GLuint texture = 0;
@@ -335,7 +335,8 @@ int main()
         for (const glm::vec3& position : cubePositions)
         {
             glm::mat4 model = glm::translate(glm::mat4(1.0f), position);
-            model = glm::rotate(model, glm::radians(15.f), glm::vec3{position.x / 15.f, position.y / 15.f, position.z / 15.f});
+            if (position != glm::vec3(0.0f)) // a zero-length axis would turn the matrix into NaN
+                model = glm::rotate(model, glm::radians(15.f), position);
             shader.setMatrix4f("model", model);
             glDrawArrays(GL_TRIANGLES, 0, static_cast<GLsizei>(std::size(vertices)));
         }

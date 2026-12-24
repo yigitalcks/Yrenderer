@@ -8,7 +8,7 @@ in vec3 Normal;
 
 uniform sampler2DArray texture1;
 
-float rate = 0.2;
+float rate = 0.15;
 void main()
 {
     vec3 N = normalize(Normal);
@@ -16,8 +16,10 @@ void main()
 
     float diffuse = max(dot(N, L), 0.0);
 
+    vec3 albedo = texture(texture1, vec3(TexCoord, float(MId))).rgb;
+
     FragColor = vec4(
-        vec3(0.65) * (rate + (1 - rate) * diffuse),
+        albedo * (rate + (1 - rate) * diffuse),
         1.0
     );
 }
